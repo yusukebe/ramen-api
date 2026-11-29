@@ -1,0 +1,19 @@
+{
+  "id": "kintoun-urayasu",
+  "name": "KINTOUN 浦安店",
+  "prefecture": "千葉県",
+  "photos": [
+    {
+      "name": "kintoun-urayasu-001.jpg",
+      "width": 800,
+      "height": 600,
+      "authorId": "chan-san"
+    },
+    {
+      "name": "kintoun-urayasu-002.jpg",
+      "width": 800,
+      "height": 600,
+      "authorId": "chan-san"
+    }
+  ]
+}
