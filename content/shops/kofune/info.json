@@ -1,0 +1,13 @@
+{
+  "id": "kofune",
+  "name": "小舟",
+  "prefecture": "北海道",
+  "photos": [
+    {
+      "name": "kofune-001.jpg",
+      "width": 800,
+      "height": 600,
+      "authorId": "otnc"
+    }
+  ]
+}
