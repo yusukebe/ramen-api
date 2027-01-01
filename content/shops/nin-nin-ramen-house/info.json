@@ -1,0 +1,30 @@
+{
+  "id": "nin-nin-ramen-house",
+  "name": "NiN NiN Ramen House",
+  "photos": [
+    {
+      "name": "nin-nin-ramen-house-001.jpg",
+      "width": 600,
+      "height": 800,
+      "authorId": "thedavidweng"
+    },
+    {
+      "name": "nin-nin-ramen-house-002.jpg",
+      "width": 600,
+      "height": 800,
+      "authorId": "thedavidweng"
+    },
+    {
+      "name": "nin-nin-ramen-house-003.jpg",
+      "width": 600,
+      "height": 800,
+      "authorId": "thedavidweng"
+    },
+    {
+      "name": "nin-nin-ramen-house-004.jpg",
+      "width": 600,
+      "height": 800,
+      "authorId": "thedavidweng"
+    }
+  ]
+}

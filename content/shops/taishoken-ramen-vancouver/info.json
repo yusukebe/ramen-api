@@ -1,0 +1,18 @@
+{
+  "id": "taishoken-ramen-vancouver",
+  "name": "Taishoken Ramen Vancouver",
+  "photos": [
+    {
+      "name": "taishoken-ramen-vancouver-001.jpg",
+      "width": 800,
+      "height": 600,
+      "authorId": "thedavidweng"
+    },
+    {
+      "name": "taishoken-ramen-vancouver-002.jpg",
+      "width": 600,
+      "height": 800,
+      "authorId": "thedavidweng"
+    }
+  ]
+}
